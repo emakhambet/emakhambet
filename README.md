@@ -1,4 +1,4 @@
-Hi, I’m Erkenaz 👋
+Hi, I’m Yerkenaz 👋
 
 Aspiring Software Developer | Student
 
