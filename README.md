@@ -30,6 +30,12 @@ An AI learning assistant for university interview practice, English conversation
 
 🔗 [Try Lumi](https://lumi-emakhambet.streamlit.app)
 
+## 📜 Certificates
+
+- **Cisco:** Introduction to Modern AI ([view badge](https://www.credly.com/badges/9bbbedeb-aae8-4495-86a9-92bc597f73fb/public_url))
+- **Cisco:** Introduction to Cybersecurity ([view badge](https://www.credly.com/badges/d4448b97-4a15-4c73-98a9-7c4fe301b655/public_url))
+- **Kaggle:** Intro to Programming ([view certificate](https://www.kaggle.com/learn/certification/yerkenazmakhambet/intro-to-programming))
+
 ## 🎯 Current Goals
 
 - Improve my programming and problem-solving skills.
