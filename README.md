@@ -32,7 +32,3 @@ An AI learning assistant for university interview practice, English conversation
 - Develop practical software projects.
 - Explore computer science and different areas of IT.
 - Build a strong foundation for a future career in technology.
-
-## 📫 Find me on GitHub
-
-[GitHub Profile](https://github.com/emakhambet)
