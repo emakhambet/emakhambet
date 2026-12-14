@@ -18,11 +18,15 @@ I’m currently developing my programming skills and working on two educational 
 
 A multilingual educational platform featuring interactive lessons, quizzes, learning progress, and gamification elements.
 
+**Built with:** HTML, CSS, JavaScript
+
 🔗 [Try Qazyna](https://emakhambet.github.io/qazyna/)
 
 ### [Lumi](https://github.com/emakhambet/lumi)
 
 An AI learning assistant for university interview practice, English conversation, and grammar improvement. Available in Kazakh, Russian, and English.
+
+**Built with:** Python, Streamlit, Google Gemini API
 
 🔗 [Try Lumi](https://lumi-emakhambet.streamlit.app)
 
